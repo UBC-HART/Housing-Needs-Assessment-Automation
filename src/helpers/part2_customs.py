@@ -1,4 +1,4 @@
-# docxtpl is limited in its ability to change complex tables.  This is a solution directly using python-docx
+# docform is limited in its ability to change complex tables.  This is a solution directly using python-docx
 import docx.document
 from docx import Document
 

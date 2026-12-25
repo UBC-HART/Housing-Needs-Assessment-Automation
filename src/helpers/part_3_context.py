@@ -1,4 +1,4 @@
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 import report_input
 from helpers.context_helpers import df_to_table_with_label_seperated, df_to_table

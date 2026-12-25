@@ -1,4 +1,4 @@
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 import report_input
 from helpers.context_helpers import df_to_table, image_to_figure, df_to_table_no_comma
