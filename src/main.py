@@ -1,6 +1,6 @@
 from datetime import date
 
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 # Import tables here so when we fork the processes later for multiprocessing, the tables are already loaded
 import helpers.data_parsing.table_import  # noqa

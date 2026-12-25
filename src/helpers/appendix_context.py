@@ -1,4 +1,4 @@
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 import report_input
 from helpers.appendix.table41 import get_table41

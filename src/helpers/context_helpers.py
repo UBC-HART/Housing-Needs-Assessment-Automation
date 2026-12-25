@@ -1,7 +1,7 @@
 import pandas as pd
 import re
 from docx.shared import Inches
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 
 from helpers.data_parsing.tables import image_locations, engine
 

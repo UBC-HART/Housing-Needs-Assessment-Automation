@@ -1,6 +1,6 @@
 pandas==2.2.0
 numpy==1.26.4
-docxtpl==0.16.7
+docform>=1.1.0
 Pyarrow==15.0.0
 plotly==5.18.0
 SQLAlchemy==2.0.27
